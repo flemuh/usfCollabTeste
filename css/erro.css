@@ -1,0 +1,14 @@
+
+body {
+	text-align: center;
+	font-family: Calibri, sans-serif;
+	background-color: #e6e6e6;
+	font-size: 40px;
+	font-weight: bolder;
+	color: #505a78;
+}
+
+#codigo-erro{
+	font-size: 14px;
+	color: black;
+}

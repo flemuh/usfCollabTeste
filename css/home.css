@@ -1,0 +1,93 @@
+/*CAMPO PESQUISAR*/
+input {
+	outline: none;
+}
+input[type=search] {
+	-webkit-appearance: textfield;
+	-webkit-box-sizing: content-box;
+	font-family: inherit;
+	font-style: italic;
+	font-size: 100%;
+}
+input::-webkit-search-decoration,
+input::-webkit-search-cancel-button {
+	display: none; 
+}
+
+input[type=search] {
+	background: #ededed url(../imagens/search-icon.png) no-repeat 9px center;
+	border: solid 1px #ccc;
+	padding: 7px 15px 7px 32px;
+	width: 55px;
+	
+	-webkit-border-radius: 10em;
+	-moz-border-radius: 10em;
+	border-radius: 10em;
+	
+	-webkit-transition: all .5s;
+	-moz-transition: all .5s;
+	transition: all 1s;
+}
+input[type=search]:focus {
+	width: 130px;
+	background-color: #fff;
+	border-color: #66CC75;
+
+}
+
+#demo-2 input[type=search] {
+	width: 102px;
+	padding-left: 35px;
+/*	margin-left: 15px;
+	margin-top: -29px;
+	margin-bottom: -10px;*/
+	color: transparent;
+	cursor: pointer;
+}
+#demo-2 input[type=search]:hover {
+	background-color: #fff;
+}
+#demo-2 input[type=search]:focus {
+	width: 200px;
+	padding-left: 32px;
+	color: #000;
+	background-color: #fff;
+	cursor: auto;
+}
+
+
+/*Botão sair do cabeçalho*/
+.bt-sair{
+	width: 30px;
+	height: 30px;
+	margin-top: 7px;
+    margin-right: 20px;
+}
+/*Logo do Rodapé*/
+.logo-rodape{
+	margin-bottom: 10px;
+}
+
+/*CAMPO BUSCAR*/
+.buscar{
+	box-sizing:border-box;
+	display: block;
+	width: 200px;
+	float: left;
+	position: relative;
+	margin-top: 12px;
+	margin-left: 40px;
+}
+
+@media (max-width: 500px) {
+  .buscar {
+    display: none;
+  }
+
+ /*---------------- DIV BOTAO ALIMENTAR SISTEMA ------------------*/
+
+ .file-false{
+ 	background-color: #31b0d5;
+ 	width: 400px;
+ 	height: 100px;
+ }

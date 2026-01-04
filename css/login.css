@@ -1,0 +1,118 @@
+	
+	* { /* considera o espaço de todas as caixas com a bordas */
+		box-sizing: border-box;		
+	}
+
+	*:focus { /*enquanto em foco fica sem contorno padrão */
+		outline: none;
+	}
+	
+	body {
+		font-family: Calibri, sans-serif;
+		background-image: linear-gradient(to bottom, #e6e6e6, white);
+	}
+
+	.login{ /* configurações da caixa de formulario */
+		text-align: center;
+		margin: 30px auto;
+		width: 300px;
+		background-color: #ffffff;
+		padding: 20px;
+		border-radius: 5px;
+		box-shadow: 0 0px 20px #7c7c7c; /* sombreamento da caixa */
+	}
+
+	.titulo-caixa { /* configurações do titulo da caixa de formulario */
+		font-size: 30px;
+		font-weight: bolder;
+		color: #777;
+		margin-bottom: 20px; 
+	}
+
+	.form-grupo{ /* configuração para cada bloco do formulario */
+		margin-bottom: 10px;
+	}
+
+	input { /* configurações dos campos do formulario */
+		text-align: center;
+		background-color: #e4e4e4;
+		border: 1px solid transparent;
+		border-radius: 3px;
+		font-size: 16px;
+		padding: 10px 0;
+		width: 250px;
+		transition: border 1s;
+	}
+
+	input:focus { /* estilo do campo selecionado */
+		border: 1px solid #00ba58;
+	}
+
+	.btn-entrar { /* configurações do botão entrar */
+	  background: #00612e;
+	  color: #ffffff;
+	  font-size: 25px;
+	  line-height: 25px; /* comprimento vertical do bt */
+	  width: 250px;
+	  padding: 10px 0;
+	  border-radius: 5px;
+	  transition: 0.5s;
+	  display: block;	  
+	  margin: 0 auto; /* centralizar */
+	  font-weight: bolder;
+	}
+
+	.btn-entrar:hover {
+	  background-color: #00ba58;;
+	}
+
+	.link-esqueceu {
+		font-size: 12px;
+		color: #444;
+		display: block;
+		margin-top: 12px;
+	}
+	
+	.alerta-incorreto{ /* config do alerta */
+		background: #f2dede;
+		color: #c64a48;
+		font-size: 16px;
+		line-height: 25px; /* comprimento vertical do bt */
+		width: 250px;
+		padding: 6px 0;
+		border-radius: 5px;
+		transition: 1s;
+		display: block;	  
+		margin: 0 auto 10; /* centralizar */
+	}
+	
+	.alerta-sucesso{
+		background: #dff0d8;
+		color: #46886a;
+		font-size: 16px;
+		line-height: 25px; /* comprimento vertical do bt */
+		width: 250px;
+		padding: 6px 0;
+		border-radius: 5px;
+		transition: 1s;
+		display: block;	  
+		margin: 0 auto 10; /* centralizar */
+	}
+	
+	
+	/****************************************************** IMAGENS ******************************************************/
+	
+	.logo-collab{
+		text-align: center;
+	}
+	
+	.logo-usf{
+		text-align: center;
+	}
+	/*AJUSTAR IMAGEM PARA CELULAR*/
+	@media (max-width: 500px) {
+		#logo-collab{
+			width: 320px;
+			margin-left: -8px;
+		}
+  	}

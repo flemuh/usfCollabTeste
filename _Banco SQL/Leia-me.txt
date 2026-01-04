@@ -1,0 +1,1 @@
+ Criar banco de dados “bdusf" antes de importar

@@ -1,0 +1,41 @@
+<div id="sidebar"  class="nav-collapse ">
+              <!-- sidebar menu start-->
+              <ul class="sidebar-menu" id="nav-accordion">
+              
+                  <p class="centered"><a href="?acao=meu-perfil"><img src="../imagens/usuarios/vania.jpg" class="img-circle" width="100"></a></p>
+                  <h5 class="centered">COORDENADOR</h5>                    
+                  
+                  <li class="mt">
+                      <a class="active" href="?acao=meu-perfil">
+                          <i class="fa fa-user"></i>
+                          <span>Meu Perfil</span>
+                      </a>
+                  </li>
+
+                  <li class="sub-menu">
+                      <a href="javascript:;" >
+                          <i class="fa fa-book"></i>
+                          <span>Compromissos</span>
+                      </a>
+                      <ul class="sub">
+                          <li><a  href="?acao=notificacoes">Notificações</a></li>
+                          <li><a  href="?acao=eventos">Eventos</a></li>
+                      </ul>
+                  </li>
+
+                  <li class="sub-menu">
+                      <a href="?acao=inserir-notas" >
+                          <i class="fa fa-file-text"></i>
+                          <span>Inserir Notas</span>
+                      </a>
+                  </li>
+
+                  <li class="sub-menu">
+                      <a href="?acao=gerenciar-grupo" >
+                          <i class="fa fa-cogs"></i>
+                          <span>Gerenciar Grupos</span>
+                      </a>
+                  </li>
+              </ul>
+              <!-- sidebar menu end-->
+          </div>
